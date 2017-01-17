@@ -80,6 +80,9 @@ To help I made a spreadsheet which includes these parameters and a comparison of
  
 [Chat Service Comparison Spreadsheet](https://docs.google.com/spreadsheets/d/1r7jvv8KZUnDItDsikkVGRG-Z5k-zYA5-_1Kg5TMstVw/edit?usp=sharing)
 
+>**Note**  
+>If you want to modify the parameter values, you can export the spreadsheet from Google Docs by clicking **File** -> **Download As**
+
 ##Conclusion
 
 ####Free tier winner
@@ -134,3 +137,8 @@ Can anyone recommend any other Chat SDKs? It doesn't have to be free, just not $
 Now imagine how much they spent on integrating Layer with their service! 
 
 I think you should think very carefully before going with a company who don't release their pricing. 
+
+
+
+
+
