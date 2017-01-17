@@ -1,8 +1,6 @@
 ##Messaging service price comparison
 
-There are a number of hosted messaging platforms that are available: [Firebase](https://firebase.google.com), [Layer](https://layer.com), [Quickbox](https://quickblox.com), [Pusher](https://pusher.com), [PubNub](https://www.pubnub.com) etc... 
-
-The the obvious question arises, **which of these services is the cheapest?**
+There are a number of hosted messaging platforms that are available: [Firebase](https://firebase.google.com), [Layer](https://layer.com), [Quickbox](https://quickblox.com), [Pusher](https://pusher.com), [PubNub](https://www.pubnub.com) etc... The the obvious question arises, **which of these services is the cheapest?**
 
 Unfortunately, the answer isn't immediately obvious because they all use different pricing metric. 
 
