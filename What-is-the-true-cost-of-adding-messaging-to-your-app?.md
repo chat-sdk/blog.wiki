@@ -1,5 +1,3 @@
-#What is the true cost of adding chat to your app?
-
 Imagine that there are two companies - Free Chat Inc. And Expensive Chat Inc. They offer the following deals:
 
 **Option 1 - Free Chat** will add provide you with an end-to-end chat product and integrate it with your app all for free. They will also allow your users to send 1 million messages per month also for free. After that, they will charge you $0.0001 per message i.e. $100 per million. 
